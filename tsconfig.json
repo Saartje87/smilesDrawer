@@ -1,16 +1,29 @@
 {
   "compilerOptions": {
-    "lib": ["es2019", "dom"],
-    "target": "es2015",
+    "lib": ["es2022", "dom", "dom.iterable"],
+    "target": "es2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "moduleDetection": "force",
+
+    "strict": false, // You want to enable this, but it will break the build for now
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+
+    "esModuleInterop": true,
     "allowJs": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
 
     "declaration": true,
+    "emitDeclarationOnly": true,
+    "declarationMap": true,
     "declarationDir": "./dist/types",
 
     // Prevent weird errors when typechecking:
     "skipLibCheck": true
   },
-  "files": [
-    "app.ts"
-  ]
+  "files": ["app.ts"]
 }
